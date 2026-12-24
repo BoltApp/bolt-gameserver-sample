@@ -4,7 +4,7 @@ import axios, { type AxiosInstance } from 'axios';
 export class BoltEndpoints {
   private client: AxiosInstance;
 
-  constructor(apiKey: string, publishableKey: string, baseURL = 'https://api.bolt.com/v1/') {
+  constructor(apiKey: string, publishableKey: string, baseURL = 'https://api.boltapp.com/v1/') {
     this.client = axios.create({
       baseURL,
       headers: {

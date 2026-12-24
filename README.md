@@ -20,8 +20,8 @@ This project showcases an example backend with the following flows implemented
 
 Bolt uses API keys to authenticate your requests. You can manage your API keys in the Bold Dashboard.
 
-- [Sandbox Dashboard](https://merchant-sandbox.bolt.com/)
-- [Production Dashboard](https://merchant.bolt.com/)
+- [Sandbox Dashboard](https://merchant-sandbox.boltapp.com/)
+- [Production Dashboard](https://merchant.boltapp.com/)
 
 ## Quick Start
 
@@ -42,7 +42,12 @@ cp server/.env.local.sample server/.env.local
 cp server/.env.staging.sample server/.env.staging
 ```
 
-Then set `BOLT_API_KEY` and `BOLT_SIGNING_SECRET` in the `server` files to your own store's values, from **Administration > API** in the Bolt merchant dashboard.
+The samples point at Bolt's demo store on staging. To use your own store, copy its values from **Administration > API** in the Bolt merchant dashboard:
+
+- In the `server` files, set `BOLT_API_KEY`, `BOLT_SIGNING_SECRET` and `BOLT_PUBLISHABLE_KEY`.
+- In the `client` files, set `VITE_BOLT_PUBLISHABLE_KEY` to the same publishable key.
+- In the `server` files, set `BOLT_BASE_URL` to `https://api-sandbox.boltapp.com/v1/` for a sandbox store, or `https://api.boltapp.com/v1/` for production.
+- In the `server` files, replace the `BOLT_CHECKOUT_*` links with your own products' checkout links.
 
 **Using script (uses Tilt):**
 
@@ -60,7 +65,7 @@ Both options will start the backend server, frontend client, and ngrok tunnel fo
 
 ## Onboarding
 
-**Merchant Dashboard:** Make sure you have fully onboarded onto our Bolt Gaming sandbox. You can [sign up](https://merchant-sandbox.bolt.com/onboarding/get-started/gaming) or [sign in](https://merchant-sandbox.bolt.com/) depending if you have an existing merchant account or not.
+**Merchant Dashboard:** Make sure you have fully onboarded onto our Bolt Gaming sandbox. You can [sign up](https://merchant-sandbox.boltapp.com/onboarding/get-started/gaming) or [sign in](https://merchant-sandbox.boltapp.com/) depending if you have an existing merchant account or not.
 
 ## Support
 
