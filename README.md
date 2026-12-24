@@ -42,6 +42,8 @@ cp server/.env.local.sample server/.env.local
 cp server/.env.staging.sample server/.env.staging
 ```
 
+Then set `BOLT_API_KEY` and `BOLT_SIGNING_SECRET` in the `server` files to your own store's values, from **Administration > API** in the Bolt merchant dashboard.
+
 **Using script (uses Tilt):**
 
 ```bash
